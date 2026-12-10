@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<app version="1">
+  <name>WiiRS MiNI</name>
+  <coder>Bartek Pingielski</coder>
+  <version>0.5.15</version>
+  <short_description>Izometryczny pokoj samorzadu MiNI PW</short_description>
+  <long_description>Po pokoju poruszaj sie krzyzakiem. A uruchamia interakcje, HOME zamyka gre. Obslugiwany jest rowniez kontroler GameCube.</long_description>
+</app>

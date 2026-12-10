@@ -1,0 +1,11 @@
+/build/
+/validation*/
+*.dol
+*.elf
+*.exe
+*.o
+*.ppm
+__pycache__/
+.venv/
+.idea/
+.vscode/
